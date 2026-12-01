@@ -39,10 +39,10 @@ for (i = 0; i < myfiles_array.length; i++) {
         roiManager("Select", j);
 
         Stack.setChannel(3);
-        getStatistics(area, meanCh3); //Ch3 is assumed to be Ex: 395 nm, Em: 488 nm
+        getStatistics(area, meanCh3); //Ch3 is assumed to be Ex: 395 nm, Em: 510 nm
 
         Stack.setChannel(2);
-        getStatistics(area, meanCh2); //Ch2 is assumed to be GFP channel (Ex: 475 nm, Em: 488 nm)
+        getStatistics(area, meanCh2); //Ch2 is assumed to be GFP channel (Ex: 475 nm, Em: 510 nm)
 
         ratio = meanCh3 / meanCh2;
 
