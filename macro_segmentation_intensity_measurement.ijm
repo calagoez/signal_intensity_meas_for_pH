@@ -7,7 +7,7 @@ Dialog.create("Segmentation settings");
 Dialog.addMessage("Select the trained Weka classifier. It must have been trained on images similar to the ones you analyze.");
 Dialog.addFile("Classifier (.model):", "");
 Dialog.addNumber("Channel used for segmentation (GFP):", 2); //This assumes GFP channel is the 2nd channel. Note that this is the denominator in the ratio.
-Dialog.addNumber("DAPI channel:", 3); //This assumes DAPI channel (Ex: 395 nm, Em: 488 nm) is the 3rd channel. Note that this is the nominator value in the ratio.
+Dialog.addNumber("DAPI channel:", 3); //This assumes DAPI channel (Ex: 395 nm, Em: 510 nm) is the 3rd channel. Note that this is the nominator value in the ratio.
 Dialog.addNumber("Background (GFP channel):", 170); //background of the two channels should be determined based on fluorescence intensity from negative controls or cell-free areas in a FOV.
 Dialog.addNumber("Background (DAPI channel):", 420);
 Dialog.addNumber("Minimum particle size:", 0.1); //to be determined based on the size of segmented objects.
